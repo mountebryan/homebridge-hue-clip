@@ -39,9 +39,9 @@
         "default": false
       },
       "includeScenes": {
-        "title": "Scenes as switches (one accessory per room)",
+        "title": "Scenes from the Hue app as switches (one accessory per room or zone)",
         "type": "boolean",
-        "default": false
+        "default": true
       },
       "exclude": {
         "title": "Exclude",
