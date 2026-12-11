@@ -1,0 +1,61 @@
+{
+  "pluginAlias": "HueClip",
+  "pluginType": "platform",
+  "singular": false,
+  "headerDisplay": "Connects to a Philips Hue bridge over its local API. Leave **Bridge address** and **Application key** empty, restart Homebridge, then press the link button on the bridge when the log asks.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Name",
+        "type": "string",
+        "default": "Hue",
+        "required": true
+      },
+      "host": {
+        "title": "Bridge address",
+        "type": "string",
+        "placeholder": "192.168.1.20",
+        "description": "IP address or hostname of the Hue bridge. Leave empty to discover it automatically."
+      },
+      "appKey": {
+        "title": "Application key",
+        "type": "string",
+        "description": "Leave empty to pair by pressing the link button; the key is then stored for you."
+      },
+      "includeSensors": {
+        "title": "Motion, temperature, light level and contact sensors",
+        "type": "boolean",
+        "default": true
+      },
+      "includeButtons": {
+        "title": "Switches and buttons (dimmer, Tap, smart button) as programmable switches",
+        "type": "boolean",
+        "default": true
+      },
+      "includeRooms": {
+        "title": "Rooms and zones as lights",
+        "type": "boolean",
+        "default": false
+      },
+      "includeScenes": {
+        "title": "Scenes as switches (one accessory per room)",
+        "type": "boolean",
+        "default": false
+      },
+      "exclude": {
+        "title": "Exclude",
+        "description": "Names or IDs of devices, rooms, zones or scenes to hide.",
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "refreshInterval": {
+        "title": "Full refresh interval (seconds)",
+        "description": "Changes arrive instantly over the event stream; this is a safety-net resync. 0 turns it off.",
+        "type": "integer",
+        "default": 300,
+        "minimum": 0
+      }
+    }
+  }
+}

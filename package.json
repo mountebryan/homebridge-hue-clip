@@ -1,0 +1,29 @@
+{
+  "name": "homebridge-hue-clip",
+  "displayName": "Hue (CLIP v2)",
+  "version": "1.0.0",
+  "description": "Philips Hue for Apple Home via Homebridge, using the local Hue API v2 with real-time updates. Lights, rooms, zones, scenes, sensors and switches.",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "homekit",
+    "hue",
+    "philips-hue",
+    "zigbee"
+  ],
+  "files": [
+    "index.js",
+    "lib",
+    "config.schema.json",
+    "README.md"
+  ],
+  "engines": {
+    "node": "^18.15.0 || ^20.7.0 || ^22",
+    "homebridge": "^1.6.0 || ^2.0.0-beta.0"
+  },
+  "scripts": {
+    "test": "node test/color.test.js"
+  }
+}
